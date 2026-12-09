@@ -4,7 +4,7 @@
   <name>rounded_table_description</name>
   <version>0.1.0</version>
   <description>URDF/xacro description of the rounded table.</description>
-  <maintainer email="todo@todo.todo">akhil-gunda</maintainer>
+  <maintainer email="yasmine.makkaoui@ipa.fraunhofer.de">Yasmine Makkaoui</maintainer>
   <license>Apache-2.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
